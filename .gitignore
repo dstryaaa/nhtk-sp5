@@ -1,0 +1,6 @@
+.env
+/api
+/queue
+*.exe
+coverage.out
+coverage.html
